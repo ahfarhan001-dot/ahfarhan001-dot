@@ -5,6 +5,9 @@ Electrical Technology student (6th semester) at Feni Polytechnic Institute, Bang
 ## 🔭 What I'm working on
 
 - **[dev-ai-tools](https://github.com/ahfarhan001-dot/dev-ai-tools)** — open-source AI tools and development skills for developers: Claude skills, CLI tools, and docs.
+- **[gmail-tools](https://github.com/ahfarhan001-dot/gmail-tools)** — tools and skills for managing a Gmail inbox: triage, mailbox summaries, and organizing exports.
+- **[github-tools](https://github.com/ahfarhan001-dot/github-tools)** — tools and skills for working with GitHub repos: public repo stats and clean release notes.
+- **[google-cloud-tools](https://github.com/ahfarhan001-dot/google-cloud-tools)** — tools and skills for using Google Cloud carefully: spend checklists and backup verification.
 
 ## 🌱 Learning
 
